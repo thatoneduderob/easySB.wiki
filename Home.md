@@ -1,0 +1,1 @@
+Welcome to the easySB wiki! Please check the pages on the right hand side to get started.
